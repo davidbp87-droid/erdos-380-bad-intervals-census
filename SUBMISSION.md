@@ -30,8 +30,7 @@ located, no claim made about it); Erdős Problem a Day, Zenodo and
 DataCite (no B(x) census to 10^8 located). Dated searches, not a
 priority proof.
 
-Repository: see README.md in this package for the GitHub URL once
-published. Rerun: ./run.sh, or python3 verify.py (ALL CHECKS PASS).
+Repository: https://github.com/davidbp87-droid/erdos-380-bad-intervals-census
 
 Publish consent: yes.
 
